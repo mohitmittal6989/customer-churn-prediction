@@ -214,7 +214,6 @@ jupyter notebook
 4. Run `churn_analysis.ipynb`
 
 ---
-
 ## Author
 
 Mohit Mittal
