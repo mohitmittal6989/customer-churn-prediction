@@ -1,5 +1,5 @@
 # Customer Churn Prediction using Machine Learning
- 
+  
 ## Overview
 
 This project predicts customer churn for a telecom company using Machine Learning. Customer churn refers to customers discontinuing a company's services. The goal of this project is to identify customers who are likely to churn based on their demographic information, account details, subscribed services, and billing information.
